@@ -1,0 +1,2 @@
+condition,model,origins_ok,origins_failed,n,MAE,RMSE,bias,MAE_neg_hours,MAE_pos_hours
+renewables,glm-5.3-flash,71,0,1681,60.716908090422365,77.10433470797359,36.7771014277216,33.294687499999995,60.848036461446505

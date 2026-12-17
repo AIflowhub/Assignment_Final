@@ -1,0 +1,12 @@
+# Dashboard runtime requirements (Streamlit Community Cloud build).
+# Loose pins so the cloud resolver picks versions with prebuilt wheels
+# for the Python version it chooses (3.13 as of Dec 2026).
+pandas
+numpy
+pyarrow
+altair
+lightgbm
+streamlit
+
+# not imported by the dashboard; kept for reproducibility of the analysis
+# matplotlib, statsmodels, scikit-learn

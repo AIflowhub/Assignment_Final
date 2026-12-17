@@ -1,0 +1,2 @@
+condition,model,origins_ok,origins_failed,n,MAE,RMSE,bias,MAE_neg_hours,MAE_pos_hours
+price,glm-5.3-flash,71,0,1681,59.10349643069602,78.1891654385234,21.567404818560377,42.7278125,59.18180215182307
