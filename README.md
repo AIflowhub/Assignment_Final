@@ -46,7 +46,8 @@ raw responses cached in `data/_cache/llm/`, prompts in `output/llm_prompts_*.jso
 
 **Dashboard (Option B)** — the forecasts and tail probabilities are packaged as a three-tab
 Streamlit app (`code/dashboard.py`), built with AI-tool assistance: model forecast overlays on
-price history, a negative-price probability calendar, and a model error table. It reads the saved
+price history, a negative-price probability calendar, and a model error table. Live app:
+<https://assignmentfinal-inon7kazufg2t6vuqb6h8s.streamlit.app/> — it reads the saved
 outputs in `output/`, exposes the classifier threshold as a live slider, and is described in
 report Section 7.
 
